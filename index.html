@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Attili Gym – Transform Your Body with certified trainers, modern equipment, and a friendly environment in Attili, Andhra Pradesh." />
+  <title>Attili Gym – Transform Your Body</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========================================================
+       SCROLL PROGRESS BAR
+  ======================================================== -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- ========================================================
+       BACK TO TOP BUTTON
+  ======================================================== -->
+  <button id="back-to-top" aria-label="Back to top">&#8679;</button>
+
+  <!-- ========================================================
+       NAVIGATION
+  ======================================================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">A</span>TTILI <span class="logo-gym">GYM</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- CTA in nav -->
+      <a href="#membership" class="nav-cta">Join Now</a>
+
+      <!-- Hamburger button (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#facilities" class="mobile-link">Facilities</a></li>
+      <li><a href="#membership" class="mobile-link">Membership</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#trainers" class="mobile-link">Trainers</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ========================================================
+       SECTION 1 – HERO
+  ======================================================== -->
+  <section id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline reveal-up">Welcome to Attili Gym</p>
+      <h1 class="hero-title reveal-up delay-1">Transform Your Body<br />at <span class="red">Attili Gym</span></h1>
+      <p class="hero-subtitle reveal-up delay-2">Unleash your potential with expert trainers, state-of-the-art equipment, and a community that pushes you further every day.</p>
+      <div class="hero-buttons reveal-up delay-3">
+        <a href="#membership" class="btn btn-primary">Join Now</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       STATS COUNTER BAR
+  ======================================================== -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-item reveal-up">
+        <span class="stat-num" data-target="1200">0</span><span class="stat-plus">+</span>
+        <p>Members</p>
+      </div>
+      <div class="stat-item reveal-up delay-1">
+        <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
+        <p>Expert Trainers</p>
+      </div>
+      <div class="stat-item reveal-up delay-2">
+        <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+        <p>Years of Excellence</p>
+      </div>
+      <div class="stat-item reveal-up delay-3">
+        <span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span>
+        <p>Classes / Week</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 2 – ABOUT US
+  ======================================================== -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Who We Are</span>
+        <h2>About <span class="red">Attili Gym</span></h2>
+        <p class="section-desc">Located in the heart of Attili, Andhra Pradesh, we've been the community's #1 fitness destination for over eight years. Our mission is simple: provide world-class facilities and expert guidance so every member reaches their personal best.</p>
+      </div>
+
+      <!-- About image + text layout -->
+      <div class="about-layout">
+        <div class="about-image reveal-left">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80"
+               alt="Attili Gym interior" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-num">8+</span>
+            <span class="badge-text">Years Strong</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3>Built for Champions,<br />Open to Everyone</h3>
+          <p>At Attili Gym, we believe fitness is for everyone – from first-timers to competitive athletes. Our 10,000 sq ft facility is equipped with the latest machines, dedicated training zones, and a passionate team ready to guide your journey.</p>
+          <p>We pride ourselves on creating an inclusive, energetic environment where motivation is contagious and results are real.</p>
+          <a href="#membership" class="btn btn-primary mt-20">Explore Membership</a>
+        </div>
+      </div>
+
+      <!-- Three feature cards -->
+      <div class="features-grid">
+        <div class="feature-card reveal-up">
+          <div class="feature-icon">🏅</div>
+          <h4>Certified Trainers</h4>
+          <p>All our coaches hold nationally recognised certifications and continuously update their skills to deliver the safest, most effective training.</p>
+        </div>
+        <div class="feature-card reveal-up delay-1">
+          <div class="feature-icon">🏋️</div>
+          <h4>Modern Equipment</h4>
+          <p>From commercial-grade free weights to advanced cardio machines, every piece of equipment is regularly maintained and upgraded.</p>
+        </div>
+        <div class="feature-card reveal-up delay-2">
+          <div class="feature-icon">🤝</div>
+          <h4>Friendly Environment</h4>
+          <p>We foster a welcoming, judgement-free zone where every member feels comfortable, respected, and inspired to push their limits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 3 – FACILITIES
+  ======================================================== -->
+  <section id="facilities" class="section-padding dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">What We Offer</span>
+        <h2>Our <span class="red">Facilities</span></h2>
+        <p class="section-desc">Everything you need under one roof, designed to help you hit every fitness goal.</p>
+      </div>
+
+      <div class="facilities-grid">
+        <div class="facility-card reveal-zoom">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Strength Training" loading="lazy" />
+            <div class="facility-overlay">
+              <span>💪</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Strength Training</h4>
+            <p>Barbells, dumbbells, squat racks, and cable machines – everything to build power and muscle.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal-zoom delay-1">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Cardio Zone" loading="lazy" />
+            <div class="facility-overlay">
+              <span>🏃</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Cardio Zone</h4>
+            <p>Treadmills, ellipticals, bikes, and rowing machines to supercharge your endurance and burn fat.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal-zoom delay-2">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?w=600&q=80" alt="Weight Loss Programs" loading="lazy" />
+            <div class="facility-overlay">
+              <span>🔥</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Weight Loss Programs</h4>
+            <p>Structured group and individual programs combining cardio, HIIT, and nutrition coaching for lasting results.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal-zoom">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=600&q=80" alt="Personal Training" loading="lazy" />
+            <div class="facility-overlay">
+              <span>🎯</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Personal Training</h4>
+            <p>One-on-one sessions tailored entirely to your body, goals, and schedule – maximum results, minimum guesswork.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal-zoom delay-1">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="Functional Training" loading="lazy" />
+            <div class="facility-overlay">
+              <span>⚡</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Functional Training</h4>
+            <p>TRX, battle ropes, kettlebells, and agility drills to build real-world strength and athletic performance.</p>
+          </div>
+        </div>
+
+        <div class="facility-card reveal-zoom delay-2">
+          <div class="facility-img">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Nutrition Guidance" loading="lazy" />
+            <div class="facility-overlay">
+              <span>🥗</span>
+            </div>
+          </div>
+          <div class="facility-info">
+            <h4>Nutrition Guidance</h4>
+            <p>Personalised meal plans and diet consultations from certified nutritionists to fuel every workout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 4 – MEMBERSHIP PLANS
+  ======================================================== -->
+  <section id="membership" class="section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Start Today</span>
+        <h2>Membership <span class="red">Plans</span></h2>
+        <p class="section-desc">Flexible plans for every budget. No hidden fees – just results.</p>
+      </div>
+
+      <div class="plans-grid">
+        <!-- Monthly -->
+        <div class="plan-card reveal-up">
+          <div class="plan-header">
+            <span class="plan-period">Monthly</span>
+            <div class="plan-price">
+              <span class="currency">₹</span>
+              <span class="amount">1,499</span>
+              <span class="period">/ mo</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li>✔ Unlimited Gym Access</li>
+            <li>✔ Cardio & Weight Zone</li>
+            <li>✔ Locker Room Access</li>
+            <li>✔ 1 Free Fitness Assessment</li>
+            <li class="disabled">✖ Personal Trainer Sessions</li>
+            <li class="disabled">✖ Nutrition Consultation</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline full-width">Get Started</a>
+        </div>
+
+        <!-- Quarterly (featured) -->
+        <div class="plan-card featured reveal-up delay-1">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-header">
+            <span class="plan-period">Quarterly</span>
+            <div class="plan-price">
+              <span class="currency">₹</span>
+              <span class="amount">3,999</span>
+              <span class="period">/ 3 mo</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li>✔ Unlimited Gym Access</li>
+            <li>✔ All Zone Access</li>
+            <li>✔ Locker Room + Towel</li>
+            <li>✔ 2 Fitness Assessments</li>
+            <li>✔ 4 Personal Trainer Sessions</li>
+            <li class="disabled">✖ Nutrition Consultation</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary full-width">Get Started</a>
+        </div>
+
+        <!-- Yearly -->
+        <div class="plan-card reveal-up delay-2">
+          <div class="plan-header">
+            <span class="plan-period">Yearly</span>
+            <div class="plan-price">
+              <span class="currency">₹</span>
+              <span class="amount">12,999</span>
+              <span class="period">/ yr</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li>✔ Unlimited Gym Access</li>
+            <li>✔ All Zone Access</li>
+            <li>✔ Locker Room + Towel</li>
+            <li>✔ Monthly Assessments</li>
+            <li>✔ 12 Personal Trainer Sessions</li>
+            <li>✔ Nutrition Consultation</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline full-width">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 5 – GALLERY
+  ======================================================== -->
+  <section id="gallery" class="section-padding dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Our Space</span>
+        <h2>Gallery</h2>
+        <p class="section-desc">Take a look inside Attili Gym.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item tall reveal-zoom">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Gym floor" loading="lazy" />
+          <div class="gallery-overlay"><span>Gym Floor</span></div>
+        </div>
+        <div class="gallery-item reveal-zoom delay-1">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Weights area" loading="lazy" />
+          <div class="gallery-overlay"><span>Weights Area</span></div>
+        </div>
+        <div class="gallery-item reveal-zoom delay-2">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Cardio zone" loading="lazy" />
+          <div class="gallery-overlay"><span>Cardio Zone</span></div>
+        </div>
+        <div class="gallery-item wide reveal-zoom">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80" alt="Functional area" loading="lazy" />
+          <div class="gallery-overlay"><span>Functional Zone</span></div>
+        </div>
+        <div class="gallery-item reveal-zoom delay-1">
+          <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=600&q=80" alt="Personal training" loading="lazy" />
+          <div class="gallery-overlay"><span>Personal Training</span></div>
+        </div>
+        <div class="gallery-item reveal-zoom delay-2">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Nutrition corner" loading="lazy" />
+          <div class="gallery-overlay"><span>Nutrition Corner</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 6 – TRAINERS
+  ======================================================== -->
+  <section id="trainers" class="section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Meet the Team</span>
+        <h2>Our <span class="red">Trainers</span></h2>
+        <p class="section-desc">Led by passionate, certified professionals who are as invested in your results as you are.</p>
+      </div>
+
+      <div class="trainers-grid">
+        <div class="trainer-card reveal-up">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=400&q=80" alt="Ravi Kumar – Head Trainer" loading="lazy" />
+            <div class="trainer-social">
+              <a href="#" aria-label="Instagram">Ig</a>
+              <a href="#" aria-label="Facebook">Fb</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Ravi Kumar</h4>
+            <span class="trainer-role">Head Strength Coach</span>
+            <p>10+ years of competitive powerlifting and coaching. Specialises in progressive overload and sports performance.</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-up delay-1">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=80" alt="Priya Reddy – Cardio & HIIT Coach" loading="lazy" />
+            <div class="trainer-social">
+              <a href="#" aria-label="Instagram">Ig</a>
+              <a href="#" aria-label="Facebook">Fb</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Priya Reddy</h4>
+            <span class="trainer-role">Cardio &amp; HIIT Coach</span>
+            <p>Certified group fitness instructor and nutritionist. Expert in fat-loss programming and high-energy group classes.</p>
+          </div>
+        </div>
+
+        <div class="trainer-card reveal-up delay-2">
+          <div class="trainer-img">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Suresh Babu – Functional Trainer" loading="lazy" />
+            <div class="trainer-social">
+              <a href="#" aria-label="Instagram">Ig</a>
+              <a href="#" aria-label="Facebook">Fb</a>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h4>Suresh Babu</h4>
+            <span class="trainer-role">Functional &amp; Sports Trainer</span>
+            <p>Ex-state-level athlete with a passion for functional movement, injury prevention, and athletic conditioning.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 7 – TESTIMONIALS
+  ======================================================== -->
+  <section id="testimonials" class="section-padding dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Member Stories</span>
+        <h2>What Our <span class="red">Members</span> Say</h2>
+      </div>
+
+      <div class="testimonial-wrapper reveal-up">
+        <div class="testimonial-slider" id="testimonial-slider">
+
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Joining Attili Gym was the best decision I've ever made. In just six months I lost 18 kg and gained confidence I never thought possible. The trainers genuinely care about your progress – it's not just another gym."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=80&q=80" alt="Asha M." loading="lazy" />
+              <div>
+                <strong>Asha M.</strong>
+                <span>Member since 2022</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The equipment is top-notch and always clean. Ravi sir's training programmes are incredibly well-structured. I've improved my deadlift by 40 kg in three months. Highly recommend to anyone serious about lifting."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=80&q=80" alt="Naresh P." loading="lazy" />
+              <div>
+                <strong>Naresh P.</strong>
+                <span>Member since 2021</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"Priya madam's HIIT classes are amazing – challenging but so fun! The atmosphere at Attili Gym keeps me coming back every single day. Best gym in the district, hands down."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="Kavitha R." loading="lazy" />
+              <div>
+                <strong>Kavitha R.</strong>
+                <span>Member since 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider controls -->
+        <button class="slider-btn prev" id="prev-btn" aria-label="Previous review">&#8249;</button>
+        <button class="slider-btn next" id="next-btn" aria-label="Next review">&#8250;</button>
+
+        <!-- Dots -->
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 8 – CONTACT
+  ======================================================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Get In Touch</span>
+        <h2>Contact <span class="red">Us</span></h2>
+        <p class="section-desc">Ready to start? Drop us a message and we'll get back to you within 24 hours.</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Info cards -->
+        <div class="contact-info reveal-left">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <h5>Address</h5>
+              <p>Main Road, Attili<br />West Godavari Dist.,<br />Andhra Pradesh – 534134</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <h5>Phone</h5>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h5>Email</h5>
+              <p>info@attiligym.in</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h5>Hours</h5>
+              <p>Mon–Sat: 5 AM – 10 PM<br />Sunday: 6 AM – 8 PM</p>
+            </div>
+          </div>
+
+          <!-- Google Maps placeholder -->
+          <div class="map-placeholder">
+            <iframe
+              title="Attili Gym Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15304.5!2d81.2500!3d16.7200!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37a0f0d1b5e7e1%3A0xb0ae9a9f1234abcd!2sAttili%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+              width="100%"
+              height="200"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal-right">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm interested in</label>
+              <select id="interest" name="interest">
+                <option value="">Select a plan / service</option>
+                <option value="monthly">Monthly Membership</option>
+                <option value="quarterly">Quarterly Membership</option>
+                <option value="yearly">Yearly Membership</option>
+                <option value="personal">Personal Training</option>
+                <option value="nutrition">Nutrition Guidance</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your goals..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+            <div class="form-success" id="form-success" aria-live="polite">
+              ✅ Thank you! We'll contact you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FOOTER
+  ======================================================== -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="logo-accent">A</span>TTILI <span class="logo-gym">GYM</span>
+          </a>
+          <p>Helping the people of Attili build stronger bodies and stronger communities since 2016.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-btn">f</a>
+            <a href="#" aria-label="Instagram" class="social-btn">in</a>
+            <a href="#" aria-label="YouTube" class="social-btn">▶</a>
+            <a href="#" aria-label="WhatsApp" class="social-btn">w</a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services links -->
+        <div class="footer-links">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#facilities">Strength Training</a></li>
+            <li><a href="#facilities">Cardio Zone</a></li>
+            <li><a href="#facilities">Personal Training</a></li>
+            <li><a href="#facilities">Weight Loss</a></li>
+            <li><a href="#facilities">Nutrition Guidance</a></li>
+            <li><a href="#facilities">Group Classes</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact info -->
+        <div class="footer-contact">
+          <h5>Contact</h5>
+          <p>📍 Main Road, Attili<br />Andhra Pradesh – 534134</p>
+          <p>📞 +91 98765 43210</p>
+          <p>✉️ info@attiligym.in</p>
+          <p>🕐 Mon–Sat: 5 AM – 10 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Attili Gym. All rights reserved.</p>
+        <p>Designed with ❤️ for the Attili community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
